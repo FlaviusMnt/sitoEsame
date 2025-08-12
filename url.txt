@@ -1,0 +1,2 @@
+http://localhost/casa/provaEsame/home.php
+http://localhost/casa/LAB12/sol12_6/lab12_6a.php
